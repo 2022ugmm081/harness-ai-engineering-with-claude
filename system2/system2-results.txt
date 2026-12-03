@@ -1,0 +1,9 @@
+System 2: Retail Support Context Strategy
+Run ID: 20261123-102634
+Tests: 28 passed, 2 skipped
+Evaluation: 6/6 passed
+Control: 1/2 regressed (requirement satisfied)
+Baseline tokens: 38708
+Assembled tokens: 16886
+Token reduction: 56.38%
+Status: SUCCESS
